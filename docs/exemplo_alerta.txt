@@ -1,0 +1,9 @@
+Custom Filter
+Rule name:
+1000000 - Exemplo de assinatura de exploracao (dados ficticios)
+servidor.exemplo 10.0.0.1
+(dpt) 443
+(src) 203.0.113.10 (BR)
+(interestedHost) servidor.exemplo
+(act) Reset
+(dst) 10.0.0.1
