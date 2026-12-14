@@ -1,0 +1,7 @@
+# Configuracao local (contem chave da API criptografada e nomes de ambientes)
+alertscriber_config.json
+vt_cache.json
+bloqueios.json
+# Relatorios e logs
+Alertas_*.txt
+*.log
